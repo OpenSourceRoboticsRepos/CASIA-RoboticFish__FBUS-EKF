@@ -119,7 +119,8 @@ The direction of these effects matches the paper's claim that refraction correct
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/IROS/2021/repos/CASIA-RoboticFish__FBUS-EKF
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/CASIA-RoboticFish__FBUS-EKF.git
+cd CASIA-RoboticFish__FBUS-EKF
 docker build --progress=plain -t osrr/casia-roboticfish__fbus-ekf:demo .
 docker run --rm --name osrr_fbusekf osrr/casia-roboticfish__fbus-ekf:demo
 # other calibration file for the replay: -e FBUS_CAMCFG=config/camerainfo.yml
